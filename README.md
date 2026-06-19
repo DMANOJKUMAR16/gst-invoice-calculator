@@ -99,3 +99,4 @@ This project was built as part of the [Digital Heroes](https://digitalheroesco.c
 ## 📄 License
 
 MIT — free to use, modify, and distribute.
+# gst-invoice-calculator
